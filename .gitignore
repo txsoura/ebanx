@@ -1,0 +1,5 @@
+node_modules/
+.env
+coverage/
+INTERVIEW_PREP.md
+DESIGN_NOTES.md
